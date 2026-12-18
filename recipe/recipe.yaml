@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.67b1"
+  version: "0.67b2"
 
 package:
   name: opentelemetry-exporter-http-transport
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-exporter-http-transport/opentelemetry_exporter_http_transport-${{ version }}.tar.gz
-  sha256: 2e55ea4688b72b235959863f049d086028cf07adbcae7b7f92921bba19080645
+  sha256: 4760070e15a3ae62ecbd82f3ac0534237330afb88972935c271ddae44a762564
 
 build:
   number: 0
